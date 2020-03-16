@@ -1,1 +1,1 @@
-Welcome to the Pojednani_sablona wiki!
+Ako používať šablónu:
